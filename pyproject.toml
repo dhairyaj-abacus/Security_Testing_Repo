@@ -1,0 +1,9 @@
+[project]
+name = "stocklattice"
+version = "3.4.1"
+description = "Warehouse, inventory and billing operations platform"
+requires-python = ">=3.11"
+dependencies = ["fastapi>=0.110", "uvicorn>=0.29", "pydantic>=2.6"]
+
+[tool.setuptools.packages.find]
+include = ["stocklattice*"]
